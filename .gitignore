@@ -1,0 +1,13 @@
+# 忽略所有 node_modules 目录（推荐）
+node_modules/
+
+# 可选：一并忽略日志、构建产物、环境变量等
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.env
+.env.local
+.vscode/
+.idea/
